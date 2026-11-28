@@ -1,39 +1,39 @@
 {
-    "dotfile-path" : "~/dotfiles/",
-    "run-pre-gpush" : "~/dotfiles/scripts/encrypt-personal",
+    "dotfile-path": "~/dotfiles/",
+    "run-pre-gpush": "~/dotfiles/scripts/encrypt-personal",
 
-    "paths" : {
-        "~/.config/" : {
-            "fastfetch" : {},
-            "idm" : {},
-            "kitty" : {},
-            "mpd" : {},
-            "nushell" : {},
-            "nvim" : {},
-            "mako" : {},
-            "rmpc" : {},
-            "rofi" : {},
-            "cava" : {},
-            "mango" : {},
-            "waybar" : {},
-            "swappy" : {}
+    "paths": {
+        "~/.config/": {
+            "fastfetch": {},
+            "idm": {},
+            "kitty": {},
+            "mpd": {},
+            "nushell": {},
+            "nvim": {},
+            "mako": {},
+            "rmpc": {},
+            "rofi": {},
+            "cava": {},
+            "mango": {},
+            "waybar": {},
+            "swappy": {}
         },
 
-        "~/" : {
-            "scripts" : {},
-            ".tmux.conf" : {
-                "from" : "tmux.conf"
+        "~/": {
+            "scripts": {},
+            ".tmux.conf": {
+                "from": "tmux.conf"
             },
-            "notebook" : {
-                "from" : "personal/notebook"
+            "notebook": {
+                "from": "personal/notebook"
             },
-            "org" : {
-                "from" : "personal/org"
+            "org": {
+                "from": "personal/org"
             }
         },
 
-        "/etc/" : {
-            "ly" : {}
+        "/etc/": {
+            "ly": {}
         }
     }
 }
