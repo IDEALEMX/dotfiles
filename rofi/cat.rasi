@@ -1,29 +1,29 @@
 * {
-    active-background: #0d0c1b;
-    active-foreground: #908f99;
-    normal-background: #0d0c1b;
-    normal-foreground: #908f99;
-    urgent-background: #413e4d;
-    urgent-foreground: #908f99;
+    active-background: #1e1923;
+    active-foreground: #98949e;
+    normal-background: #1e1923;
+    normal-foreground: #98949e;
+    urgent-background: #474b75;
+    urgent-foreground: #98949e;
 
-    alternate-active-background: #0d0c1b;
-    alternate-active-foreground: #908f99;
-    alternate-normal-background: #0d0c1b;
-    alternate-normal-foreground: #908f99;
-    alternate-urgent-background: #0d0c1b;
-    alternate-urgent-foreground: #908f99;
+    alternate-active-background: #1e1923;
+    alternate-active-foreground: #98949e;
+    alternate-normal-background: #1e1923;
+    alternate-normal-foreground: #98949e;
+    alternate-urgent-background: #1e1923;
+    alternate-urgent-foreground: #98949e;
 
-    selected-active-background: #655b60;
-    selected-active-foreground: #0d0c1b;
-    selected-normal-background: #655b60;
-    selected-normal-foreground: #c2c2c6;
-    selected-urgent-background: #413e4d;
-    selected-urgent-foreground: #0d0c1b;
+    selected-active-background: #6a688a;
+    selected-active-foreground: #1e1923;
+    selected-normal-background: #6a688a;
+    selected-normal-foreground: #c6c5c8;
+    selected-urgent-background: #474b75;
+    selected-urgent-foreground: #1e1923;
 
-    background-color: #0d0c1b;
+    background-color: #1e1923;
     background: @active-background;
     foreground: @active-foreground;
-    border-color: #5b5b6f;
+    border-color: #6a6177;
     spacing: 2;
 }
 

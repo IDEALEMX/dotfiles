@@ -1,10 +1,10 @@
 sort=-time
 layer=overlay
-background-color=#0f0c1b
+background-color=#1e1923
 width=280
 height=1080
 border-size=2
-border-color=#a59694
+border-color=#bf9c9b
 icons=0
 max-icon-size=64
 default-timeout=8000
