@@ -1,6 +1,7 @@
 {
     "dotfile-path": "~/dotfiles/",
     "run-pre-gpush": "~/dotfiles/scripts/encrypt-personal",
+    "run-post-gpush": "echo 'DONE!'",
 
     "paths": {
         "~/.config/": {
@@ -14,7 +15,6 @@
             "rmpc": {},
             "rofi": {},
             "cava": {},
-            "mango": {},
             "waybar": {},
             "swappy": {}
         },
